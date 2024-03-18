@@ -20,4 +20,13 @@ This will create a bot with the name of your choosing.
 /stress remove <players>
 ```
 Remove a bot or a bunch of bots.   
-`<players>` = All the bots you want to removed, supports Minecraft command selectors like @a and @r.
+`<players>` = All the bots you want to removed, supports Minecraft command selectors like @a and @r.     
+Can be one bot, can be all, can be whatever.
+
+## Chat:
+```vb
+/strees chat <players> <message>
+```
+You can make a bot chat.   
+`<players>` = All the bots you want to chat. (See "remove" command for more details on players).    
+`<message>` = The message you want the bot to say or a command if prefixed with "/" to run.
