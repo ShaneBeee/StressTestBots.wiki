@@ -14,3 +14,10 @@ Names are pulled from the `nicks.txt` file.
 ```
 This will create a bot with the name of your choosing.    
 `<name>` = The name of the player to spawn.
+
+## Remove:
+```vb
+/stress remove <players>
+```
+Remove a bot or a bunch of bots.   
+`<players>` = All the bots you want to removed, supports Minecraft command selectors like @a and @r.
