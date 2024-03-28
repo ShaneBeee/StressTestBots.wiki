@@ -37,5 +37,5 @@ You can make a bot chat.
 `<message>` = The message you want the bot to say or a command if prefixed with "/" to run.    
 **Permission**: `stresstestbots.command.chat`
 > [!TIP]
-> You can make all bots chat using `/stress chat @a some message`
+> You can make all bots chat using `/stress chat @a some message`    
 > Or you can make a random bot chat using `/stress chat @r some message`
