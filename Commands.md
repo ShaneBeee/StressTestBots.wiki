@@ -25,6 +25,8 @@ Remove a bot or a bunch of bots.
 `<players>` = All the bots you want to removed, supports Minecraft command selectors like @a and @r.     
 Can be one bot, can be all, can be whatever.     
 **Permission**: `stresstestbots.command.remove`
+> [!TIP]
+> You can remove all by using `/stress remove @a`
 
 ## Chat:
 ```vb
@@ -34,3 +36,6 @@ You can make a bot chat.
 `<players>` = All the bots you want to chat. (See "remove" command for more details on players).    
 `<message>` = The message you want the bot to say or a command if prefixed with "/" to run.    
 **Permission**: `stresstestbots.command.chat`
+> [!TIP]
+> You can make all bots chat using `/stress chat @a some message`
+> Or you can make a random bot chat using `/stress chat @r some message`
