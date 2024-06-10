@@ -30,7 +30,7 @@ Can be one bot, can be all, can be whatever.
 
 ## Chat:
 ```vb
-/strees chat <players> <message>
+/stress chat <players> <message>
 ```
 You can make a bot chat.   
 `<players>` = All the bots you want to chat. (See "remove" command for more details on players).    
