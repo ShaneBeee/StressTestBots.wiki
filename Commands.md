@@ -5,7 +5,7 @@
 ```  
 This will create a randomly named bot.    
 Names are pulled from the `nicks.txt` file.    
-`<amount>` = How many bots to create at once (optional).     
+`<amount>` = How many bots to create at once (optional) (This will be capped at your server's max players).     
 `<delay-ticks>` = How many ticks between each join of a new bot.    
 **Permission**: `stresstestbots.command.create`
 
